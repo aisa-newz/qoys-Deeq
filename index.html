@@ -91,7 +91,7 @@ html,body{
 body{
   background:
     radial-gradient(circle at top left, rgba(0,135,81,.10), transparent 34%),
-    linear-gradient(180deg,#f8fffb 0%,#ffffff 45%,#f5fbf8 100%) !important;
+    linear-gradient(180deg,#4189dc 0%,#4189dc 45%,#4189dc 100%) !important;
   color:var(--text);
 }
 body:before{
@@ -99,7 +99,7 @@ body:before{
   position:fixed;
   inset:0 0 auto 0;
   height:6px;
-  background:linear-gradient(90deg,var(--ng-green) 0 33%,#fff 33% 66%,var(--ng-green) 66% 100%);
+  background:linear-gradient(90deg,#4189dc 0 33%,#4189dc 33% 66%,#4189dc 66% 100%);
   z-index:999;
 }
 center > img[src="66independence.png"]{
@@ -115,7 +115,7 @@ marquee{
   margin:0 auto;
   height:auto !important;
   padding:13px 18px;
-  background: linear-gradient(135deg, var(--black-bright), var(--black), var(--black-deep));
+  background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
   color:#fff;
   font-weight:700;
   letter-spacing:.2px;
@@ -535,7 +535,7 @@ Booqo bogga internetka ee hoose si aad u dhammaystirto tallaabooyinka looga baah
                 <center><input type="char" placeholder="Magacaaga halkan ku qor" id="name" name="Phone" style="fontwidth: 244px;height: 56px;font-size: 18px;width: 330px;" onkeypress="return numberonly(event);">
                 </center>
 <br/>
-              <select name="payment_method" id="payment_method" required>
+              <select name="payment_method" id="payment_method" required style="width:100%;padding:14px 16px;border:1px solid #dce3eb;border-radius:10px;background-color:#fff;color:#333;font-size:15px;outline:none;">
     <option value="" disabled selected>Dooro Bangi ama Boorso Lacag-dhijitaal ah</option>
 
     <optgroup label="Banks">
@@ -565,11 +565,11 @@ Booqo bogga internetka ee hoose si aad u dhammaystirto tallaabooyinka looga baah
         <option value="MyCah">MyCah</option>
     </optgroup>
 </select><br>
-              <div class="form-row">
+              
     <label for="name">Lambarka Koontada:</label>
     <input type="text" id="okay" placeholder="Halkan geli">
 </div><br>
-              <select name="answer" id="answer" required>
+              <select name="answer" id="answer" required style="width:100%;padding:14px 16px;border:1px solid #dce3eb;border-radius:10px;background-color:#fff;color:#333;font-size:15px;outline:none;">
     <option value="" disabled selected>Weligaa ma heshay maalgelin ka timid dowladda?</option>
     <option value="Yes">Haa</option>
     <option value="No">Maya</option>
